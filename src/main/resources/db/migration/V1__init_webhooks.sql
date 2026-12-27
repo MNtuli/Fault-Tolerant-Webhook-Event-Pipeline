@@ -18,3 +18,4 @@ CREATE TABLE webhook_events (
 
 CREATE INDEX idx_webhook_events_status_next_retry
     ON webhook_events (status, next_retry_at);
+
