@@ -9,3 +9,5 @@ spring:
     open-in-view: false
   flyway:
     enabled: true
+webhook:
+  secret: ${WEBHOOK_SECRET:local-dev-secret-change-me}
